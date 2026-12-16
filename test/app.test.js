@@ -13,4 +13,4 @@ describe('API', () => {
     });
 });
 
-expect(res.body.message).toMatch(/Bonsoir/);
+expect(res.body.message).toMatch(/Bonsoir_erreur/);
