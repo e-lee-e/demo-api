@@ -4,7 +4,6 @@ pipeline {
   environment {
     REGISTRY   = 'docker.io'
     IMAGE_NAME = 'theeggy/demo-api'
-    // IMAGE_TAG est calculé dans le stage Checkout : <build>-<commit 7 car.>
   }
 
   options {
